@@ -9,6 +9,8 @@
 ![React](https://img.shields.io/badge/React-19-087ea4?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)
 
+### [Try the live demo](https://pixelmind-pink.vercel.app)
+
 **English** · [Türkçe](README.tr.md)
 
 </div>
@@ -102,7 +104,9 @@ The layout adapts to narrow windows, works with a keyboard and respects the redu
 
 ## Getting started
 
-You need [Node.js](https://nodejs.org) 22.22.2 or newer and [Git](https://git-scm.com).
+The quickest way is the [live demo](https://pixelmind-pink.vercel.app). It needs no installation, and your projects stay in your browser.
+
+To run PIXELMIND on your own computer, you need [Node.js](https://nodejs.org) 22.22.2 or newer and [Git](https://git-scm.com).
 
 ```sh
 git clone https://github.com/coderpsycho81/pixelmind.git

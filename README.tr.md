@@ -9,6 +9,8 @@
 ![React](https://img.shields.io/badge/React-19-087ea4?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)
 
+### [Canlı demoyu deneyin](https://pixelmind-pink.vercel.app)
+
 [English](README.md) · **Türkçe**
 
 </div>
@@ -102,7 +104,9 @@ Arayüz dar pencerelere uyum sağlar, klavyeyle kullanılabilir ve azaltılmış
 
 ## Başlarken
 
-[Node.js](https://nodejs.org) 22.22.2 veya daha yenisi ve [Git](https://git-scm.com) gerekir.
+En hızlı yol [canlı demo](https://pixelmind-pink.vercel.app). Kurulum gerekmez, projeleriniz tarayıcınızda kalır.
+
+PIXELMIND’ı kendi bilgisayarınızda çalıştırmak için [Node.js](https://nodejs.org) 22.22.2 veya daha yenisi ve [Git](https://git-scm.com) gerekir.
 
 ```sh
 git clone https://github.com/coderpsycho81/pixelmind.git

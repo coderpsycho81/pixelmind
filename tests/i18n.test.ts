@@ -14,6 +14,8 @@ const unescape = (s: string) => s.replace(/\\(.)/g, '$1');
 function usedKeys(): string[] {
   const keys = new Set<string>();
   for (const source of sources) for (const m of source.matchAll(/\btr\('((?:[^'\\]|\\.)*)'/g)) keys.add(unescape(m[1]!));
+  // Labels of `[label, key]` lists that go through tr(label).
+  for (const source of sources) for (const list of source.matchAll(/\(\[(\[[^\n]*?\])\] as const\)\.map\(\(\[(\w+)[^\n]*/g)) if (list[2] === 'label' || list[2] === 'title') for (const m of list[1]!.matchAll(/\['([^']{2,})'/g)) keys.add(m[1]!);
   SHORTCUTS.forEach(([group, rows]) => { keys.add(group); rows.forEach(([, does]) => keys.add(does)); });
   Object.values(KIND_LABELS).forEach((k) => keys.add(k));
   FONT_CHOICES.filter((f) => f.label.startsWith('System')).forEach((f) => keys.add(f.label));

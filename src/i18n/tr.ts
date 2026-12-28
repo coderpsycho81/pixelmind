@@ -187,6 +187,8 @@ export const TR: Record<string, string> = {
   'Page name': 'Sayfa adı',
   'Crop': 'Kırpma',
   'Reset': 'Sıfırla',
+  'Width': 'Genişlik',
+  'Height': 'Yükseklik',
   'Screen density': 'Ekran yoğunluğu',
   'Phones and high-density laptops capture at 2× or 3×. Choosing the match scales the image down, so sizes read as real CSS pixels.': 'Telefonlar ve yüksek yoğunluklu dizüstüler 2× veya 3× görüntü alır. Doğru değeri seçince görüntü küçültülür ve boyutlar gerçek CSS pikseli olarak okunur.',
   'Original': 'Özgün',

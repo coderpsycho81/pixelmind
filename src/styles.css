@@ -1,0 +1,95 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/instrument-sans/wght.css';
+
+/*
+ * True neutral greys keep the interface from tinting how screenshot colours are
+ * judged. Print-ink accents carry fixed meanings: cyan selects and acts,
+ * magenta measures, yellow marks uncertainty.
+ */
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-well: #0f0f0f;
+  --color-ground: #141414;
+  --color-panel: #1a1a1a;
+  --color-raised: #232323;
+  --color-hover: #2a2a2a;
+  --color-line: #2c2c2c;
+  --color-line-strong: #434343;
+  --color-text: #ededed;
+  --color-soft: #b4b4b4;
+  --color-faint: #8f8f8f;
+  --color-cyan: #38bdd8;
+  --color-cyan-dim: #123840;
+  --color-magenta: #f0629f;
+  --color-yellow: #e9c94b;
+  --color-red: #f47067;
+  --color-green: #5fc58c;
+
+  --font-sans: 'Instrument Sans Variable', system-ui, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Mono', 'SF Mono', Menlo, Consolas, monospace;
+
+  --text-2xs: 0.6875rem;
+  --text-2xs--line-height: 1rem;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1.125rem;
+  --text-sm: 0.8125rem;
+  --text-sm--line-height: 1.25rem;
+
+  --radius-xs: 2px;
+  --radius-sm: 3px;
+  --radius-md: 5px;
+  --radius-lg: 8px;
+
+  --shadow-pop: 0 1px 0 rgb(255 255 255 / 0.04) inset, 0 12px 32px rgb(0 0 0 / 0.5), 0 2px 6px rgb(0 0 0 / 0.4);
+
+  --animate-enter: enter 140ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+@keyframes enter {
+  from { opacity: 0; transform: translateY(4px); }
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body {
+    background: var(--color-ground);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: var(--text-sm);
+    line-height: 1.25rem;
+    font-feature-settings: 'tnum';
+    -webkit-font-smoothing: antialiased;
+    overscroll-behavior: none;
+  }
+  button:not(:disabled), summary, [role='treeitem'] { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-cyan); outline-offset: 1px; }
+  ::selection { background: var(--color-cyan); color: var(--color-black); }
+  * { scrollbar-width: thin; scrollbar-color: var(--color-line-strong) transparent; }
+  input[type='number'] { appearance: textfield; }
+  input[type='number']::-webkit-inner-spin-button { display: none; }
+  input[type='range'] { accent-color: var(--color-cyan); }
+  input[type='checkbox'] { accent-color: var(--color-cyan); }
+  dialog::backdrop { background: rgb(0 0 0 / 0.6); }
+}
+
+@utility checker {
+  background: repeating-conic-gradient(#3a3a3a 0% 25%, #2a2a2a 0% 50%) 0 0 / 12px 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Scroll areas contain their hidden labels, which would otherwise make the page around them scroll. */
+@layer base {
+  .overflow-auto,
+  .overflow-y-auto {
+    position: relative;
+  }
+}

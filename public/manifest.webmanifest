@@ -1,0 +1,10 @@
+{
+  "name": "PIXELMIND",
+  "short_name": "PIXELMIND",
+  "description": "Local-only visual reverse engineering studio for website screenshots",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#141414",
+  "theme_color": "#141414",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

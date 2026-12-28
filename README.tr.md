@@ -22,7 +22,7 @@ PIXELMIND, web sitesi ekran görüntülerini parçalarına ayıran ücretsiz ve 
 - [Neden PIXELMIND](#neden-pixelmind)
 - [Özellikler](#özellikler)
 - [Başlarken](#başlarken)
-- [İlk adımlar](#ilk-adımlar)
+- [Adım adım kullanım](#adım-adım-kullanım)
 - [Dışa aktarma biçimleri](#dışa-aktarma-biçimleri)
 - [Klavye kısayolları](#klavye-kısayolları)
 - [Nasıl çalışır](#nasıl-çalışır)
@@ -122,7 +122,7 @@ npm run preview
 
 `dist/` klasörü her statik sunucuda, kök dizinde veya alt klasörde çalışır. Çevrimdışı kullanım için HTTPS veya `localhost` gerekir. `dist/index.html` dosyasını doğrudan diskten açmak işe yaramaz.
 
-## İlk adımlar
+## Adım adım kullanım
 
 Elinizde ekran görüntüsü yoksa ilk sayfada **Örneği aç** düğmesine basın.
 
